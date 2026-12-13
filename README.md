@@ -21,6 +21,18 @@ I build engineering systems that make software quality more scalable, feedback f
 - **Supported a zero-downtime system migration:** Led quality engineering across APIs, ERP, MDM, CDC, message queues, and downstream workflows for a time-entry system rolled out to approximately 300 users.
 - **Built and maintained a layered automation framework:** Approximately 1,500 tests across multiple testing layers, with around 70% coverage.
 
+## Open-source work
+
+### [pdfsense](https://pypi.org/project/pdfsense/) · [Source code](https://github.com/KiamaM/python-pdf-reader)
+
+A Python package for extracting content from text-based PDFs while preserving document reading order and reconstructing difficult table structures. It detects columns in ruled and unruled tables, joins wrapped cell text, reconnects rows that continue across pages, removes repeated headers and footers, and exports content as plain text, Markdown, or structured row records.
+
+```bash
+python -m pip install pdfsense
+```
+
+Released as version 0.1.0 under the MIT License. Scanned or image-only pages require OCR before extraction.
+
 ## Technical toolkit
 
 - **Languages:** Python, JavaScript, TypeScript, SQL
@@ -42,4 +54,3 @@ I'm interested in SDET, Quality Engineering, Test Automation, and AI-assisted en
 ---
 
 *Professional examples are described at a high level. Proprietary source code, customer information, and internal implementation details are not published here.*
-
